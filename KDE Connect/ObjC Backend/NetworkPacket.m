@@ -247,3 +247,6 @@ NetworkPacketType const NetworkPacketTypeRunCommand               = @"kdeconnect
 
 NetworkPacketType const NetworkPacketTypeVirtualMonitor = @"kdeconnect.virtualmonitor";
 NetworkPacketType const NetworkPacketTypeVirtualMonitorRequest = @"kdeconnect.virtualmonitor.request";
+// Sparky Stereo OS (row 1016): the link before a stream, negotiated with the computer
+NetworkPacketType const NetworkPacketTypeHotspot = @"kdeconnect.hotspot";
+NetworkPacketType const NetworkPacketTypeHotspotRequest = @"kdeconnect.hotspot.request";

@@ -12,6 +12,10 @@
 737000000000000000001002 = { isa = PBXBuildFile; fileRef = 737000000000000000000002; };
 737000000000000000000003 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KDE Connect/Plugins and Plugin Views/VirtualMonitor/VirtualMonitorView.swift"; sourceTree = "<group>"; };
 737000000000000000001003 = { isa = PBXBuildFile; fileRef = 737000000000000000000003; };
+101600000000000000000000 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KDE Connect/Plugins and Plugin Views/Hotspot/Hotspot.swift"; sourceTree = "<group>"; };
+101600000000000000001000 = { isa = PBXBuildFile; fileRef = 101600000000000000000000; };
+101600000000000000000001 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KDE Connect/Plugins and Plugin Views/Hotspot/HotspotNegotiation.swift"; sourceTree = "<group>"; };
+101600000000000000001001 = { isa = PBXBuildFile; fileRef = 101600000000000000000001; };
 737000000000000000002000 = { isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en"; path = "Sparky/Resources/en.lproj/VirtualMonitor.strings"; sourceTree = "<group>"; };
 737000000000000000002001 = { isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "Sparky/Resources/pt-BR.lproj/VirtualMonitor.strings"; sourceTree = "<group>"; };
 737000000000000000002002 = { isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "es"; path = "Sparky/Resources/es.lproj/VirtualMonitor.strings"; sourceTree = "<group>"; };
@@ -66,6 +70,7 @@
 		A0A04432267BF38700CC21DD /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A04431267BF38700CC21DD /* MainTabView.swift */; };
 		A0A04437267BF38A00CC21DD /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0A04436267BF38A00CC21DD /* Preview Assets.xcassets */; };
 		A0A04442267BF38A00CC21DD /* KDE_Connect_Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A04441267BF38A00CC21DD /* KDE_Connect_Tests.swift */; };
+		101600000000000000001002 /* HotspotNegotiationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 101600000000000000000002 /* HotspotNegotiationTests.swift */; };
 		A0A0444D267BF38A00CC21DD /* KDE_Connect_UITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A0444C267BF38A00CC21DD /* KDE_Connect_UITests.swift */; };
 		A0A0445B267BF40400CC21DD /* DevicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A0445A267BF40400CC21DD /* DevicesView.swift */; };
 		A0A0445D267BF41200CC21DD /* DevicesDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A0445C267BF41200CC21DD /* DevicesDetailView.swift */; };
@@ -218,6 +223,7 @@
 		A0A04438267BF38A00CC21DD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A0A0443D267BF38A00CC21DD /* KDE ConnectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "KDE ConnectTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A0A04441267BF38A00CC21DD /* KDE_Connect_Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KDE_Connect_Tests.swift; sourceTree = "<group>"; };
+		101600000000000000000002 /* HotspotNegotiationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotspotNegotiationTests.swift; sourceTree = "<group>"; };
 		A0A04443267BF38A00CC21DD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A0A04448267BF38A00CC21DD /* KDE ConnectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "KDE ConnectUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A0A0444C267BF38A00CC21DD /* KDE_Connect_UITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KDE_Connect_UITests.swift; sourceTree = "<group>"; };
@@ -405,7 +411,7 @@
 		A0A04423267BF38700CC21DD = {
 			isa = PBXGroup;
 			children = (
-737000000000000000000000,737000000000000000000001,737000000000000000000002,737000000000000000000003,737000000000000000003000,
+737000000000000000000000,737000000000000000000001,737000000000000000000002,737000000000000000000003,737000000000000000003000,101600000000000000000000,101600000000000000000001,
 				A0A0442E267BF38700CC21DD /* KDE Connect */,
 				A0A04440267BF38A00CC21DD /* KDE Connect Tests */,
 				A0A0444B267BF38A00CC21DD /* KDE Connect UITests */,
@@ -457,6 +463,7 @@
 			isa = PBXGroup;
 			children = (
 				A0A04441267BF38A00CC21DD /* KDE_Connect_Tests.swift */,
+				101600000000000000000002 /* HotspotNegotiationTests.swift */,
 				A0A04443267BF38A00CC21DD /* Info.plist */,
 			);
 			path = "KDE Connect Tests";
@@ -859,7 +866,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-737000000000000000001001,737000000000000000001002,737000000000000000001003,
+737000000000000000001001,737000000000000000001002,737000000000000000001003,101600000000000000001000,101600000000000000001001,
 				1499A8DA2698BF0F00FDF493 /* LanLinkProvider.m in Sources */,
 				1499A8DD2698BF0F00FDF493 /* BaseLinkProvider.m in Sources */,
 				1499A8E22698BF6900FDF493 /* NetworkPacket.m in Sources */,
@@ -948,6 +955,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A0A04442267BF38A00CC21DD /* KDE_Connect_Tests.swift in Sources */,
+				101600000000000000001002 /* HotspotNegotiationTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -26,6 +26,7 @@ class KdeConnectSettings: NSObject, ObservableObject {
     
     // FIXME: actually read what plugins are available
     static let IncomingCapabilities: [NetworkPacket.`Type`] = [
+        .hotspot,
         .virtualMonitor,
         .virtualMonitorRequest,
         .ping,
@@ -39,6 +40,7 @@ class KdeConnectSettings: NSObject, ObservableObject {
         .runCommand,
     ]
     static let OutgoingCapabilities: [NetworkPacket.`Type`] = [
+        .hotspotRequest,
         .virtualMonitor,
         .virtualMonitorRequest,
         .ping,

@@ -466,6 +466,11 @@ static const NSInteger allowedTimestampDifferenceSeconds = 1800; // 30 minutes
         if ([pluginID isEqualToString:NetworkPacketTypeVirtualMonitorRequest]) {
             [plugins setObject:[[VirtualMonitor alloc] initWithControlDevice:self] forKey:NetworkPacketTypeVirtualMonitor];
             [pluginsEnableStatus setValue:@TRUE forKey:NetworkPacketTypeVirtualMonitor];
+        } else if ([pluginID isEqualToString:NetworkPacketTypeHotspotRequest]) {
+            // the computer negotiates the link before a stream (Sparky Stereo OS, row 1016); its answers arrive as
+            // kdeconnect.hotspot, the key the received packets are routed by
+            [plugins setObject:[[Hotspot alloc] initWithControlDevice:self] forKey:NetworkPacketTypeHotspot];
+            [pluginsEnableStatus setValue:@TRUE forKey:NetworkPacketTypeHotspot];
         } else if ([pluginID isEqualToString:NetworkPacketTypePing]) {
             [plugins setObject:[[Ping alloc] initWithControlDevice:self] forKey:NetworkPacketTypePing];
             [pluginsEnableStatus setValue:@TRUE forKey:NetworkPacketTypePing];

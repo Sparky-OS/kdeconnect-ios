@@ -10,3 +10,5 @@
 "vm_back" = "Go back";
 "vm_missing" = "Flat Headset could not be opened. Install its package, then try again.";
 "vm_timeout" = "The computer did not reply. Reconnect and check again.";
+"hs_asking" = "Asking the computer for the best link for the stream…";
+"hs_cable" = "On this iPhone: turn on Personal Hotspot in Settings, then connect the USB cable; the computer takes the link over it.";

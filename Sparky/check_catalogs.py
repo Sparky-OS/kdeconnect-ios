@@ -13,4 +13,4 @@ for lang in spec['languages']:
     assert all(json.loads(v).strip() for _, v in entries), lang
 for key in spec['keys']:
     print('| ' + key + ' | ' + ' | '.join('yes' for _ in spec['languages']) + ' |')
-print('PASS: all 12 virtual-monitor strings in ten native catalogs')
+print('PASS: all ' + str(len(spec['keys'])) + ' virtual-monitor strings in ten native catalogs')

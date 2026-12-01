@@ -67,6 +67,8 @@ FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypePair;
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypePing;
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeVirtualMonitor;
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeVirtualMonitorRequest;
+FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeHotspot;
+FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeHotspotRequest;
 
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeMPRIS;
 

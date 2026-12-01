@@ -10,3 +10,5 @@
 "vm_back" = "Retour";
 "vm_missing" = "Impossible d’ouvrir Flat Headset. Installez son paquet, puis réessayez.";
 "vm_timeout" = "L’ordinateur n’a pas répondu. Reconnectez-le et vérifiez à nouveau.";
+"hs_asking" = "Demande à l’ordinateur de la meilleure liaison pour le flux…";
+"hs_cable" = "Sur cet iPhone : activez le Partage de connexion dans Réglages, puis branchez le câble USB ; l’ordinateur prend la liaison par le câble.";

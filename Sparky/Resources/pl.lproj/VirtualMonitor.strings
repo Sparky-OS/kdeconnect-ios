@@ -10,3 +10,5 @@
 "vm_back" = "Wróć";
 "vm_missing" = "Nie można otworzyć Flat Headset. Zainstaluj pakiet i spróbuj ponownie.";
 "vm_timeout" = "Komputer nie odpowiedział. Połącz ponownie i sprawdź jeszcze raz.";
+"hs_asking" = "Pytanie komputera o najlepsze połączenie dla strumienia…";
+"hs_cable" = "Na tym iPhonie: włącz Hotspot osobisty w Ustawieniach, a potem podłącz kabel USB; komputer przejmie przez niego połączenie.";

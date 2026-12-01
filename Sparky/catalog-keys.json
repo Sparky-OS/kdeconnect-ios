@@ -23,6 +23,8 @@
     "vm_catch",
     "vm_back",
     "vm_missing",
-    "vm_timeout"
+    "vm_timeout",
+    "hs_asking",
+    "hs_cable"
   ]
 }
