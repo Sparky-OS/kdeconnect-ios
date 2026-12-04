@@ -31,6 +31,13 @@ final class HotspotNegotiationTests: XCTestCase {
         XCTAssertEqual(HotspotNegotiation.onAnswer(["state": "no-path", "message": "m"]), .noPath(computerSays: "m"))
     }
 
+    func testIOSSaysWhenItsSaveIsRefused() {
+        XCTAssertTrue(HotspotNegotiation.saveTaken(.applied))
+        XCTAssertTrue(HotspotNegotiation.saveTaken(.alreadyThere))
+        XCTAssertFalse(HotspotNegotiation.saveTaken(.refused))
+        XCTAssertFalse(HotspotNegotiation.saveTaken(.failed))
+    }
+
     func testTheOtherAnswers() {
         XCTAssertEqual(HotspotNegotiation.onAnswer(["state": "shared"]), .stayShared)
         XCTAssertEqual(HotspotNegotiation.onAnswer(["state": "stopped"]), .stopped)

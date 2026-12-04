@@ -21,19 +21,31 @@ struct VirtualMonitorView: View {
         }
     }
 
-    /// Catch asks the computer for its link first, when it can negotiate one; the receiver opens once the link is there
+    private func say(_ key: String) -> String { NSLocalizedString(key, tableName: "VirtualMonitor", comment: "") }
+
+    /// Catch asks the computer for its link first, when it can negotiate one; the receiver opens once the computer
+    /// answers on that link (on the computer's hotspot or the cable, at its address)
     private func catchWithLink() {
         guard let hotspot else { openReceiver(); return }
-        linkSays = NSLocalizedString("hs_asking", tableName: "VirtualMonitor", comment: "")
+        linkSays = say("hs_asking")
         hotspot.requestLink { action in
             switch action {
-            case .stayShared, .join, .cableUp:
+            case .stayShared, .reached:
                 linkSays = nil
                 openReceiver()
+            case let .join(_, _, channel, _):
+                // iOS asks the person once; the receiver opens when the computer answers on its hotspot
+                linkSays = String(format: say("hs_saving"), channel)
+            case let .cableUp(_, says):
+                linkSays = says
             case let .cable(says):
-                linkSays = says + " " + NSLocalizedString("hs_cable", tableName: "VirtualMonitor", comment: "")
+                linkSays = says + " " + say("hs_cable")
             case let .cableAbsent(says), let .noPath(says), let .failed(says):
                 linkSays = says
+            case let .notSaved(channel):
+                linkSays = String(format: say("hs_not_saved"), channel, say("vm_catch"))
+            case .notReached:
+                linkSays = String(format: say("hs_not_reached"), say("vm_catch"))
             case .stopped:
                 linkSays = nil
             }

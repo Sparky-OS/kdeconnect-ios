@@ -12,3 +12,6 @@
 "vm_timeout" = "O computador não respondeu. Reconecte e verifique novamente.";
 "hs_asking" = "Perguntando ao computador qual a melhor ligação para a transmissão…";
 "hs_cable" = "Neste iPhone: ative o Acesso Pessoal nos Ajustes e conecte o cabo USB; o computador assume a ligação por ele.";
+"hs_saving" = "O iOS pede uma vez para salvar o ponto de acesso do computador (canal %1$ld) e depois se conecta a ele.";
+"hs_not_saved" = "O iOS não adicionou o ponto de acesso do computador (canal %1$ld): conecte-se a ele nas configurações de Wi-Fi e toque em %2$@ de novo.";
+"hs_not_reached" = "O celular não alcançou o computador pela nova ligação em 90 segundos. Verifique o Wi-Fi ou o cabo e toque em %1$@ de novo.";

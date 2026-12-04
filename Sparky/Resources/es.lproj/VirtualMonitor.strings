@@ -12,3 +12,6 @@
 "vm_timeout" = "El equipo no respondió. Vuelve a conectar y comprobar.";
 "hs_asking" = "Preguntando al ordenador cuál es la mejor conexión para la transmisión…";
 "hs_cable" = "En este iPhone: active Compartir Internet en Ajustes y conecte el cable USB; el ordenador toma la conexión por él.";
+"hs_saving" = "iOS le pide una vez guardar el punto de acceso del ordenador (canal %1$ld) y después se conecta a él.";
+"hs_not_saved" = "iOS no añadió el punto de acceso del ordenador (canal %1$ld): conéctese a él en los ajustes de wifi y vuelva a pulsar %2$@.";
+"hs_not_reached" = "El teléfono no alcanzó el ordenador por la nueva conexión en 90 segundos. Compruebe el wifi o el cable y vuelva a pulsar %1$@.";

@@ -25,6 +25,9 @@
     "vm_missing",
     "vm_timeout",
     "hs_asking",
-    "hs_cable"
+    "hs_cable",
+    "hs_saving",
+    "hs_not_saved",
+    "hs_not_reached"
   ]
 }

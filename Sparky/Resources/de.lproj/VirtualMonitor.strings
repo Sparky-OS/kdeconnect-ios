@@ -12,3 +12,6 @@
 "vm_timeout" = "Der Computer hat nicht geantwortet. Verbinden Sie ihn erneut und prüfen Sie noch einmal.";
 "hs_asking" = "Der Computer wird nach der besten Verbindung für den Stream gefragt…";
 "hs_cable" = "Auf diesem iPhone: Schalten Sie in den Einstellungen „Persönlicher Hotspot“ ein und verbinden Sie dann das USB-Kabel; der Computer übernimmt die Verbindung darüber.";
+"hs_saving" = "iOS fragt einmal, ob der Hotspot des Computers (Kanal %1$ld) gespeichert werden soll, und verbindet sich dann.";
+"hs_not_saved" = "iOS hat den Hotspot des Computers (Kanal %1$ld) nicht hinzugefügt: Verbinden Sie sich in den WLAN-Einstellungen damit und tippen Sie dann erneut auf %2$@.";
+"hs_not_reached" = "Das Telefon hat den Computer über die neue Verbindung nicht innerhalb von 90 Sekunden erreicht. Prüfen Sie das WLAN oder das Kabel und tippen Sie dann erneut auf %1$@.";

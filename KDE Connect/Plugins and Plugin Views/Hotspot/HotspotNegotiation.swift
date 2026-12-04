@@ -24,6 +24,19 @@ enum HotspotNegotiation {
 
     static let stopBody: [String: Any] = ["action": "stop"]
 
+    /// How long the iPhone waits for the computer at its address on the new link, as the Android app waits
+    static let linkWait: TimeInterval = 90
+    /// Where the computer is reached on that link: KDE Connect's port, as the Android app checks
+    static let kdeConnectPort: UInt16 = 1716
+
+    /// What iOS said of the save (NEHotspotConfigurationManager.apply's error): none, the configuration already there
+    /// (alreadyAssociated), the person's refusal (userDenied), or another error
+    enum Saved: Equatable { case applied, alreadyThere, refused, failed }
+
+    /// Apple: "A successful configuration doesn't mean the device has joined that Wi-Fi network", so an applied or
+    /// existing save goes on to wait for the computer at its address; a refusal or another error is said at once
+    static func saveTaken(_ saved: Saved) -> Bool { saved == .applied || saved == .alreadyThere }
+
     enum Action: Equatable {
         /// the computer's hotspot: saved with NEHotspotConfiguration (the person approves once); the stream goes to
         /// the computer's address on it
@@ -39,6 +52,12 @@ enum HotspotNegotiation {
         case noPath(computerSays: String)
         case failed(computerSays: String)
         case stopped
+        /// after a join or the cable: the computer answered at its address on the new link; the stream goes there
+        case reached(address: String)
+        /// iOS did not save the computer's hotspot: the person refused it, or iOS could not (said at once)
+        case notSaved(channel: Int)
+        /// the computer did not answer at its address on the new link within `linkWait`
+        case notReached
     }
 
     static func onAnswer(_ answer: [String: Any]) -> Action {

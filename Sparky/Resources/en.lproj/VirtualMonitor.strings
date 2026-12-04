@@ -12,3 +12,6 @@
 "vm_timeout" = "The computer did not reply. Reconnect and check again.";
 "hs_asking" = "Asking the computer for the best link for the stream…";
 "hs_cable" = "On this iPhone: turn on Personal Hotspot in Settings, then connect the USB cable; the computer takes the link over it.";
+"hs_saving" = "iOS asks you once to save the computer's hotspot (channel %1$ld), then joins it.";
+"hs_not_saved" = "iOS did not add the computer's hotspot (channel %1$ld): join it in the Wi-Fi settings, then press %2$@ again.";
+"hs_not_reached" = "The phone did not reach the computer on the new link within 90 seconds. Check the Wi-Fi or the cable, then press %1$@ again.";

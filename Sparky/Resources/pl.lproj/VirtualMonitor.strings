@@ -12,3 +12,6 @@
 "vm_timeout" = "Komputer nie odpowiedział. Połącz ponownie i sprawdź jeszcze raz.";
 "hs_asking" = "Pytanie komputera o najlepsze połączenie dla strumienia…";
 "hs_cable" = "Na tym iPhonie: włącz Hotspot osobisty w Ustawieniach, a potem podłącz kabel USB; komputer przejmie przez niego połączenie.";
+"hs_saving" = "iOS raz poprosi o zapisanie hotspotu komputera (kanał %1$ld), a potem się z nim połączy.";
+"hs_not_saved" = "iOS nie dodał hotspotu komputera (kanał %1$ld): połącz się z nim w ustawieniach Wi-Fi, a potem naciśnij ponownie %2$@.";
+"hs_not_reached" = "Telefon nie połączył się z komputerem przez nowe łącze w ciągu 90 sekund. Sprawdź Wi-Fi lub kabel i naciśnij ponownie %1$@.";
